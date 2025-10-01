@@ -1,0 +1,64 @@
+body{
+    background-color:white;
+    color:black;
+}
+h1{
+    text-align: center;
+}
+.con{
+    height:100px;
+    width:100px;
+    margin:2px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 40px;
+    background-color: black;
+    color: beige;
+
+}
+.game{
+    text-align: center;
+    height: 150px;
+    width:350px;
+    display: block; /* Makes the button a block-level element */
+    margin: 0 auto; 
+    gap:2px;
+}
+.res{
+    display: block; 
+    margin:180px auto;
+    cursor:pointer;
+    height:40px;
+    width:80px;
+    background-color:olive;
+    border: 1px solid black;
+    border-radius: 15px;
+    font-size: 15px;
+    box-shadow:2px black ;
+  
+}
+.res:hover{
+    cursor: pointer;
+    background-color: brown;
+    font-size: 16px;
+}
+.msg{
+    display: block; /* Makes the button a block-level element */
+    margin-left: 580px; 
+    margin-bottom: 100px;
+
+}
+.new{
+    cursor:pointer;
+    margin-left:45px;
+    height:50px;
+    width:90px;
+    color:white;
+    background-color:rgb(172, 61, 61);
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow:2px rgb(129, 65, 65) ;
+}
+.hide{
+    display: none;
+}
